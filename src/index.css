@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-bg-primary: #0E1420;
+  --color-bg-secondary: #141B2B;
+  --color-bg-card: #1B2436;
+  --color-bg-input: #1E2A3D;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A9B2C8;
+  --color-text-muted: #6E7A96;
+  --color-text-link: #3A8DFF;
+  
+  --color-accent-blue: #007AFF;
+  --color-accent-green: #00C48C;
+  --color-accent-yellow: #FFC300;
+  --color-accent-red: #FF5E57;
+  --color-accent-purple: #7A61FF;
+  
+  --color-border-default: #2A344A;
+  --color-border-highlight: #3A8DFF;
+  
+  --font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  
+  --transition-default: all 0.25s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

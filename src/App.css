@@ -1,0 +1,217 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border-default);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 48px 24px;
+  flex: 1;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.tool-card {
+  background-color: var(--color-bg-card);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid var(--color-border-default);
+  cursor: pointer;
+  transition: var(--transition-default);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.tool-card:hover {
+  border-color: var(--color-border-highlight);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.tool-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.tool-card-description {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.tool-content {
+  background-color: var(--color-bg-card);
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid var(--color-border-default);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.tool-header {
+  margin-bottom: 32px;
+}
+
+.tool-header-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.tool-header-description {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  background-color: var(--color-bg-input);
+  border: 1px solid var(--color-border-default);
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 16px;
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  transition: var(--transition-default);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-border-highlight);
+  box-shadow: 0 0 0 1px var(--color-border-highlight);
+}
+
+.form-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-family);
+  cursor: pointer;
+  transition: var(--transition-default);
+  border: none;
+}
+
+.button-primary {
+  background-color: var(--color-border-highlight);
+  color: var(--color-text-primary);
+}
+
+.button-primary:hover {
+  background-color: #5EA2FF;
+}
+
+.button-secondary {
+  background-color: transparent;
+  border: 1px solid var(--color-border-highlight);
+  color: var(--color-border-highlight);
+}
+
+.button-secondary:hover {
+  background-color: rgba(58, 141, 255, 0.1);
+}
+
+.button-back {
+  background-color: transparent;
+  border: none;
+  color: var(--color-text-link);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-bottom: 24px;
+  transition: var(--transition-default);
+}
+
+.button-back:hover {
+  color: #5EA2FF;
+}
+
+.result-section {
+  margin-top: 32px;
+  padding: 24px;
+  background-color: var(--color-bg-secondary);
+  border-radius: 12px;
+  border: 1px solid var(--color-border-default);
+}
+
+.result-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.result-code {
+  background-color: var(--color-bg-primary);
+  border-radius: 8px;
+  padding: 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  word-break: break-all;
+  overflow-x: auto;
+  border: 1px solid var(--color-border-default);
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.info-text {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.tonconnect-button {
+  background-color: var(--color-border-highlight) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
